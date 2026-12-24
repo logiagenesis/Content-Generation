@@ -58,3 +58,19 @@ All Flow, Omni 1.2 Flash, Frames, 9:16, 360p, 6 s, x1, 6 credits each. 18 credit
 | Motion tests 360p\test C - hand lifts ring 5.mp4 | `still5` / none | A woman's elegant hand with natural short nails reaches in from the right, gently picks the ring up off the silk between thumb and forefinger and lifts it toward the camera, turning it slowly so the diamonds flash. The silk shifts where the ring was. The camera follows the ring upward, background falls out of focus. Keep the ring's design exactly the same. No lens flare stars. Sound: soft fabric rustle, no music. | Hand looks real, but there is a ghost double-image mid-clip and the ring is redrawn (band changes). Not usable as is |
 
 Lesson: the first final was a slideshow because every prompt told the model to keep things still and only slide the camera. Start frame + end frame (two stills) with a described camera move gives real travel. A described action on the product gives real motion and, for a simple turn, kept the ring intact.
+
+## De Wet v2 - real motion - 2026-12-24, 19:33 to 19:50
+
+Flow, Omni 1.2 Flash, Frames with start AND end still, 9:16, 720p, 4 s, x1. 7 clips x 12 = 84 credits (about 592 to about 508, not re-read). Prompts word for word in the repo file `PROMPTS.md` and in `De Wet v2 - real motion\clips`.
+
+| File | Verdict |
+|---|---|
+| clips\clip 1 - ring 1 to 2 | Good. Light sweep, real pan across silk. Small star glints on ring 1 |
+| clips\clip 2 - ring 2 to 3 | Good. Camera rises, ring 3 approached from a distance |
+| clips\clip 3 - ring 3 to 4 | Good, quick |
+| clips\clip 4 - ring 4 to 5 | Weakest. Messy middle: dark silk, a stray ghost ring for a few frames |
+| clips\clip 5 - ring 5 to 6 | Good. Ring 5 slides out of focus, ring 6 racks in |
+| clips\clip 6 - ring 6 to 7 | Good flight between silk folds. Ends with a big star flare on ring 7 |
+| clips\clip 7 - ring 7 to 8 | Good. Blurry mid-move, settles on ring 8 |
+| music - Gemini - Silk and Stone - 60s.mp3 | Made in the Gemini app from a text request. Seconds 20 to 51 used. Claude cannot hear it; chosen by loudness shape only |
+| De Wet Jewellers - 8 rings - v2 real motion - 720p.mp4 | 31.4 s. Clips joined end to start (shared frames), Flow audio removed, Gemini music added, small real logo at the bottom throughout, real-logo end card. Joined with ffmpeg |

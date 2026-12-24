@@ -47,3 +47,6 @@
   Three 360p motion tests run (18 credits): ring turning, camera flight between two stills (start + end frame),
   hand lifting the ring. A and B show real motion with the ring intact; C redraws the ring. Files in
   `05 Generated Images\2026-12-24\Motion tests 360p`.
+- 19:30 to 19:50: v2 made after Dennis asked for real motion, better sound and the logo. Seven 720p clips with start
+  and end frames (84 credits), music generated in the Gemini app, logo overlay and end card added with ffmpeg.
+  Everything also pushed to github.com/logiagenesis/Content-Generation (public repo) at Dennis's request.

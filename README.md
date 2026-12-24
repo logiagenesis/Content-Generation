@@ -3,14 +3,13 @@
 Everything Claude learned, tested and made for Dennis (Logi-Ink) on 24 December 2026, dumped here as-is.
 This is a copy of the working folder `G:\Shared drives\Google Desktop\Content Generation\Claude\` plus the videos that are small enough for GitHub.
 
-Last updated: 2026-12-24, 19:45 (Africa/Johannesburg).
+Last updated: 2026-12-24, 19:50 (Africa/Johannesburg).
 
 ## Where things stand right now
 
 - **Images: working.** Nano Banana 3 in Flow makes accurate, good-looking product stills from the real ring photos, at no credit cost.
 - **Video v1: rejected.** Claude delivered a 26-second De Wet video (8 rings, 720p). Dennis called it "a slideshow", and he is right: each ring barely moved and the changes between rings were slides. Kept in `06 Videos` as the example of what not to do.
-- **Video v2: in progress.** Real camera travel between rings, using a start frame and an end frame per clip. Clip 1 is done and checked (in `06 Videos`). Clips 2 to 7 were sent to Flow at 19:35 and had not been downloaded or checked when this was written.
-- **Still to do on v2:** download and check clips 2 to 7, join them, replace the sound (Dennis: the Flow sound "is horrible"), put the real logo on, deliver.
+- **Video v2: delivered 19:50.** `06 Videos/v2 - real motion - De Wet 8 rings 720p with music and logo.mp4`. Seven 720p clips with real camera travel between rings (start frame + end frame per clip), Flow's sound removed, music made in the Gemini app, real logo at the bottom throughout plus an end card. Known faults: clip 4 has a messy middle with a stray ghost ring, clip 6 ends on a star flare, 720p only. Not yet judged by Dennis.
 - **Credits:** 702 at the start of the day. 610 after v1. About 508 expected after the motion tests and all 7 v2 clips (not re-read in Flow).
 - **Claude's honest self-rating on this software:** about 45 to 50%. Knows the buttons, costs and limits. Has not yet proven it can direct motion that sells a product.
 

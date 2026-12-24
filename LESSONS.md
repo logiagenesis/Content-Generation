@@ -15,6 +15,9 @@ The first video came out as a slideshow because the prompts asked for one. Every
 5. **Exact words on screen.** Never from the video model. Use the Type Overlays or Stringout tools, or add them outside Flow.
 6. **Logo.** Put the real logo file on outside Flow. Do not ask Flow to draw it.
 
+7. **Music.** The Gemini app makes a 60-second instrumental track from a plain text request and offers an MP3 download. Use that and drop Flow's own sound.
+8. **Joining clips.** If clip N ends on the same still that clip N+1 starts on, the clips join without a visible cut.
+
 ## What fails
 
 - Text edits of a finished video ("remove the lens flares"): cost 6 credits, flares still there. Not possible at all on videos over 15 s.
