@@ -1,0 +1,49 @@
+# Log
+
+## 2026-12-24
+
+- Dennis supplied 17 transcript files and 3 screenshots in `Source Information Transcripts`.
+- Read all transcripts in full. Two pairs are duplicates (see `01 Evidence\Transcript Index.md`), so 15 distinct sources.
+- Launched a deep research task to verify every claim against Google's own documentation, plan pages and
+  release notes, with South Africa and the Google AI Pro plan as the test case. Report pending.
+- Created this folder structure. Wrote the transcript index, the claims register and a first-read opinion.
+- Not yet done: verified report, working rules (waiting on the research), testing anything live inside Flow.
+- Research report came back. Wrote `02 Reports\Verified Facts`, updated every status in the Claims Register,
+  replaced the draft rules with `04 Working Rules\Rules for Flow and Nano Banana 3.md`.
+- Dennis supplied Claude's own account of the De Wet Flow session (all prompts and results). Filed it unedited in
+  `01 Evidence` and wrote `02 Reports\De Wet Diagnosis`.
+- Still not done: live read of the Flow account, viewing the actual videos, full research report saved as a file.
+- Opened Flow in Dennis's Chrome and read the account: balance, settings, both sets of defaults, every tool listed,
+  and stepped through the One Take video. Wrote `02 Reports\Live Check of Flow`. Corrected the Verified Facts,
+  the rules and the diagnosis where the live account disagreed. Left the agent toggle on as found; the agent chat
+  now shows as a floating box instead of the side panel.
+- Dennis pointed out Claude had not read Google's own guides, only a summary. Read first-hand, in full: the Nano
+  Banana 3 prompting guide, the DeepMind Omni prompt guide, seven Flow Academy lessons and one Academy workflow.
+  Wrote `02 Reports\What Google Teaches`, rewrote the prompt rules, corrected the diagnosis.
+  Still unread: three Academy lessons, six Academy workflows, help-centre pages word for word.
+- Section 1 (reading) completed and audited: all 10 Academy lessons, all 7 Academy workflows, 10 Flow help pages,
+  both Google prompting guides. See `02 Reports\Section 1 - Reading - complete and audited.md`. Four of Claude's
+  earlier statements were wrong or half right and are corrected. Dennis's second audit document filed in Evidence
+  and reconciled.
+- Section 2 (images, hands-on) completed and audited. 18 tests: 9 in Flow (named reference, short prompt, object
+  editor, Extract, Color, Image Extract, Shot Explorer, Mockup) and 9 in the Gemini app (image studio, Select,
+  Resize, Erase, Restyle, a saved Style called with @). 0 credits, balance still 702. Agent toggle turned back on.
+  See `02 Reports\Section 2 - Images hands-on - complete and audited.md`. Seven new rules added (31 to 37).
+- Dennis supplied a fuller copy of the audit document (the first copy had lost its tables) and the script that
+  writes it. Both filed in `01 Evidence`. Script not run. Its claims about the Gemini app and Flow editor were
+  checked against today's tests in the Section 2 report.
+- Dennis asked for every generated image to be kept on the drive and logged like a repo. Created
+  `05 Generated Images` with a dated folder, a `Generation Log.md`, all of today's files, and a full-size copy of
+  all 55 pictures in the Flow project. Claude's bulk download made Chrome block downloads from Flow; Dennis allowed
+  it again.
+- Section 3 (video, hands-on) completed and audited. 8 tests, 20 credits (702 to 682). Made one unbroken 14-second
+  take with Extend. The text edit failed to remove flares. An orbit redraws the ring. Type Overlays and Stringout
+  work for exact words. See `02 Reports\Section 3 - Video hands-on - complete and audited.md`. Rules 38 to 46 added.
+- De Wet final video made (18:30 to 19:00). One 24-second take in Flow at 720p, all 8 rings, built from 1 Frames clip
+  and 7 Extends of 3 s each with a still as reference. 72 credits (682 to 610). No extension had to be redone.
+  Real-logo end card added outside Flow with ffmpeg. Final is in `05 Generated Images\2026-12-24\De Wet final`.
+  Flow says a video over 15 s cannot be text-edited, but Extend still works past 15 s. Agent toggle switched back on.
+- 19:15: Dennis rejected the final as "a slideshow". Correct: each ring barely moved and the changes were slides.
+  Three 360p motion tests run (18 credits): ring turning, camera flight between two stills (start + end frame),
+  hand lifting the ring. A and B show real motion with the ring intact; C redraws the ring. Files in
+  `05 Generated Images\2026-12-24\Motion tests 360p`.

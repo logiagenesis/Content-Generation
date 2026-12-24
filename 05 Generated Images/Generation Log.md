@@ -1,0 +1,60 @@
+# Generation log
+
+Every picture or video Claude generates in a Google tool is saved under this folder and gets a line here.
+Newest day at the bottom. Cost is Flow credits. Images cost 0.
+
+## 2026-12-24
+
+Folder: `2026-12-24\Flow` and `2026-12-24\Gemini app`. Project in Flow: "Dec 24 - 13:25".
+
+| File | Tool and model | Settings | Prompt or action | Cost | Verdict |
+|---|---|---|---|---|---|
+| 01 ring1 on ivory silk - image 1 - 2K.jpg | Flow, Nano Banana 3 | 9:16, 2K, thinking High, 2 images | `@ring1` standing upright on soft folds of ivory silk, deep navy background falling into shadow. Macro close-up, 100mm lens, shallow depth of field, one hard key light from the upper left. Keep the stones, setting and band of the ring exactly as shown. | 0 | Good. Matches the product by eye. No petals, no flare |
+| 02 ring1 on ivory silk - image 2 invented back view - 2K.jpg | same run | same | same | 0 | Not usable as a true product picture. The model invented a back view |
+| 03 image 1 with silk recoloured navy - 2K.jpg | Flow image editor, Color | hex #0C145C on "fabric background" | one click, Apply | 0 | Works. Ring untouched |
+| 04 ring cut out - transparent - 2K.png | Flow image editor, Extract | on "Ring" | one click | 0 | Works. Clean transparent cut-out |
+| 05 Image Extract layers - gold ring with petals.zip | Flow tool, Image Extract | on the older "Ring on silk satin" picture | 4 layers: stone, ring, petals, background | 0 | Works. Petals come off as a layer |
+| 06 Shot Explorer - side - Pro - 1K.jpg | Flow tool, Shot Explorer | Perspective: side, Pro | button | 0 | Pretty, but the side of the ring is invented. Came back 16:9 from a 9:16 picture |
+| 07 Shot Explorer - overhead - Fast - 1K.jpg | Flow tool, Shot Explorer | Perspective: overhead, Fast | button | 0 | Bad. Ring is a dot |
+| 08 Mockup - billboard - Pro - 1K.jpg | Flow tool, Mockup | billboard, Pro | button | 0 | Looks real, but it added its own words ("THE DIAMOND COLLECTION") |
+| 09 VIDEO test 1 - push-in - 360p 6s - 6 credits.mp4 | Flow, Omni 1.2 Flash, Frames, start frame = file 01 | 9:16, 360p, 6 s, 1 take | Slow push-in toward the ring as light glides across the stones. Sound: soft room tone. No music. | 6 | Push-in is smooth and the ring holds. "Light glides" produced star flares at seconds 1 to 3 |
+| 10 VIDEO test 2 - edit then two extends - one take 14s - 360p.mp4 | Flow scene editor, Omni 1.2 Flash | text edit, then Extend 4 s, then Extend 4 s | Edit: "From 0:01 to 0:04, remove the star-shaped lens flares on the stone. Keep the ring, the silk, the camera push-in and the timing unchanged." Extend 1: "The camera keeps moving in one smooth motion, now arcing slowly to the right around the ring. No lens flare. No music." Extend 2: "The camera keeps arcing in the same smooth motion and settles on the side of the ring, then holds still. No lens flare. No music." | 6 + 4 + 4 | One unbroken 14-second take. Both joins are invisible. But the flares are still in the first 6 seconds, and as the camera goes round the ring is redrawn (stone looks smaller, halo changes) |
+| 11 VIDEO test 3 - Stringout Creator - text card plus clip.mp4 | Flow tool, Stringout Creator | 9:16, Full, one text card + the 14 s clip | Text card: "Claude test card" | 0 | Works as a joiner. The card only lasts 0.4 s |
+| 12 VIDEO test 4 - Type Overlays - typed text over the clip.mp4 | Flow tool, Type Overlays | Instrument Sans, Medium, size 84, white | Text: "TEST R 12 345" over the 14 s clip | 0 | Words exact, but too wide for the frame and cut off at the sides. 11-minute render |
+| Gemini app\10 ring from words only - after Select, Resize, Erase, Golden hour.jpeg | Gemini app, Images (Nano Banana 3) | 9:16 then resized 1:1 | Words only, no product photo. Then Select (background to burgundy velvet), Resize 1:1, Erase (shadow), Restyle Golden hour | 0 | Tools all work. Not a De Wet ring. Golden hour turned the white gold yellowish |
+| Gemini app\11 test earrings - plain.jpeg | Gemini app, Images | 1:1 | A pair of pearl drop earrings in yellow gold on ivory silk, macro close-up, 1:1. | 0 | Test subject only. Made up, not stock |
+| Gemini app\12 test earrings - with the saved Style applied.jpeg | Gemini app, saved Style @navyivorysilktest | 1:1 | `@navyivorysilktest` Redo this image in this style. | 0 | The Style carried its look (burgundy velvet, cream silk, hard light) onto a different product |
+
+Credits: 702 at the start of the day, 682 after the rows above.
+
+### Older pictures from the same Flow project
+
+`2026-12-24\Flow\Whole project - every image at full size` holds 55 pictures, `flow_001` to `flow_055`: every image that was in the project at 17:20, including the earlier De Wet session (the petal pictures and the One Take stills). Those were generated before this log existed. Their prompts are in `01 Evidence\De Wet Flow session - prompts and results - Claude account.md`.
+
+## De Wet final video - 2026-12-24, 18:30 to 19:00
+
+Credits: 682 before, 610 after. 72 spent, all of it in the finished video (8 x 9). The stills cost nothing.
+
+| File | Tool / model | Settings | Prompt | Credits | Verdict |
+|---|---|---|---|---|---|
+| De Wet final\stills used\still2 ... still8 (7 files) | Flow, Nano Banana 3 | 9:16, 2K, High, x1, real ring photo as `@` reference | `[ring upload]` standing upright on soft folds of ivory silk, deep navy background falling into shadow. Macro close-up, 100mm lens, shallow depth of field, one hard key light from the upper left. Keep the stones, setting, band and metal colour of the ring exactly as shown. No petals, no text. | 0 | Matched set. Each is recognisably its design. Not compared pixel for pixel with the real photos. Ring 2 gold leans slightly rose |
+| (ring 1 still is `Flow\01 ring1 ivory still`) | | | | | |
+| De Wet final - work in progress\wip 01 - rings 1 to 2 - 720p 6s.mp4 | Flow, Omni 1.2 Flash, Frames then Extend | 9:16, 720p, 3 s + 3 s | Opening: Slow, smooth push-in toward the ring. The silk and the light stay still. No lens flare. Sound: soft room tone. No music. Extend: The camera keeps moving in one smooth motion: it glides to the right across the silk, the [first] ring slides out of frame on the left, and the camera arrives at the ring from the reference image, standing on the same ivory silk, and settles on it. Keep that ring exactly as in the reference. No lens flare. No music. | 18 | Good. Checked by contact sheet |
+| De Wet final - work in progress\wip 02 - rings 1 to 5 - 720p 15s.mp4 | same, 3 more Extends with `still3`, `still4`, `still5` | 3 s each | Same Extend prompt ("the ring in view slides out") | 27 | Good. Every ring arrived sharp and correct first time |
+| De Wet final - work in progress\wip 03 - rings 1 to 8 - 720p 24s - no end card.mp4 | same, 3 more Extends with `still6`, `still7`, `still8` | 3 s each | Same Extend prompt; ring 8 adds "settles on it and holds still" | 27 | Good. This is the untouched Flow download, 720x1280, 24 s |
+| De Wet final\De Wet Jewellers - 8 rings - 720p 9x16 - FINAL.mp4 | wip 03 + end card joined by Claude with ffmpeg (not Flow) | 720x1280, 26.3 s, 0.7 s fade into the card | none | 0 | Final. End card is the real logo file from the De Wet site folder on ivory #F4F1EA. Nothing AI-drawn on it |
+| De Wet final\end card - real logo.png | made by Claude from `de-wet-logo.png` | 720x1280 | none | 0 | Real logo pixels, scaled down only |
+
+Known faults in the final: 720p is the top resolution Flow gives on this plan. Each ring is on screen 3 s, not the 1.5 to 1.8 s in the brief (3 s is the shortest Extend). The move between rings reads as a slide/wipe with a visible straight edge, not a true camera pan. No petals, by client rule 5.1. VB1097 (ring 1) is marked HOLD in the client file and is still in the video.
+
+## Motion tests - 2026-12-24, 19:17 to 19:25 (after Dennis called the final "a slideshow")
+
+All Flow, Omni 1.2 Flash, Frames, 9:16, 360p, 6 s, x1, 6 credits each. 18 credits (610 to about 592, not re-read).
+
+| File | Start / end frame | Prompt | Verdict |
+|---|---|---|---|
+| Motion tests 360p\test A - ring 1 turns, light sweep.mp4 | ring 1 still / none | The ring slowly turns on the spot, a full quarter rotation, so its side profile and the diamonds along the band come into view. The camera arcs low around it in the opposite direction. A soft breeze ripples the silk behind. A narrow band of light sweeps across the stones and they glitter. Shallow depth of field. Keep the ring's design exactly the same. No lens flare stars. Sound: soft room tone, no music. | Real motion. The ring turns to full side profile and stays the same ring |
+| Motion tests 360p\test B - camera flight ring 1 to ring 2.mp4 | ring 1 still / `still2` | One continuous, energetic camera move with no cut and no wipe: the camera pulls back from the first ring, sweeps low and fast across the rippling ivory silk with motion blur, the silk folds rushing past the lens, then rises and lands in a close-up on the gold ring, which catches a moving glint of light. Real travel through space. No lens flare stars. Sound: soft whoosh, no music. | Real camera travel across the silk and a real approach to ring 2. Ring 1 leaves the frame abruptly near the start |
+| Motion tests 360p\test C - hand lifts ring 5.mp4 | `still5` / none | A woman's elegant hand with natural short nails reaches in from the right, gently picks the ring up off the silk between thumb and forefinger and lifts it toward the camera, turning it slowly so the diamonds flash. The silk shifts where the ring was. The camera follows the ring upward, background falls out of focus. Keep the ring's design exactly the same. No lens flare stars. Sound: soft fabric rustle, no music. | Hand looks real, but there is a ghost double-image mid-clip and the ring is redrawn (band changes). Not usable as is |
+
+Lesson: the first final was a slideshow because every prompt told the model to keep things still and only slide the camera. Start frame + end frame (two stills) with a described camera move gives real travel. A described action on the product gives real motion and, for a simple turn, kept the ring intact.

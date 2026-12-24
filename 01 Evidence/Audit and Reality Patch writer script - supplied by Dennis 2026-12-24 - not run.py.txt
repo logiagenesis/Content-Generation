@@ -1,0 +1,177 @@
+import os
+import zipfile
+
+print("Files in cwd:", os.listdir("."))
+
+report_md = """# Comprehensive Audit of Google's Image and Video AI Stack: Why Google Flow Fails Expectations and How to Master It (December 2026)
+
+If your results in Google Flow look chaotic, over-censored, or nothing like the polished demos circulating online—and if Claude has been feeding you instructions that do not match the buttons on your screen—you are encountering a documented ecosystem fracture, not user error. This audit of Google's image and video generation stack as of December 24, 2026 traces the breakdown to three concrete causes: a rapid six-week product overhaul at Google that occurred **after** Claude's training cutoffs; widely reported quality, prompt-adherence, and moderation regressions following Google's December 5 migration to **Gemini Omni 1.2 Flash**; and factual errors, product-name mix-ups, and newly retired workflows embedded inside the reference tutorials you collected.
+
+Between November 5 and December 22, 2026, Google retired much of Google Flow's legacy model lineup—removing **Veo Extend**, **Veo 3.1 Fast**, **Veo 3.1 Quality**, **Omni Flash 1.1**, and (two days ago) **Nano Banana Pro**—while rolling out **Omni Flash 1.2** (at up to double the Flow 720p credit cost on 8–10 second clips), **Nano Banana 3**, eight dedicated Flow Image Tools, a **Google Pics** upgrade, **Lyria 4**, and an Ultra-only 60-second Flow Agent preview. Because Anthropic's latest Claude Opus 5.6 and Sonnet 5.6 models carry an **October 2026** knowledge cutoff—and Claude Fable 5.2 and Haiku 5.5 stop at **June 2026**—Claude's base weights are blind to Google's active Flow models, credit tables, and Nano Banana 3 layer APIs unless you explicitly brief it.
+
+The bright side of this audit is that Google's **image generation engine (Nano Banana 3)** delivers genuine production control once you move beyond flat single-prompt regeneration and adopt its object isolation, true RGBA transparency, layer decomposition, HEX/font targeting, and strict "keep-clause" editing discipline. Video generation inside Flow is currently far less predictable and requires defensive workflows: 360p-to-1080p credit arbitrage, strict edit-before-extend sequencing, A/B fallback testing on **Veo 3.1 Lite**, and knowing when to leave Flow for Google Cloud Vertex AI, Google Vids, or code-rendered animation.
+
+---
+
+## Why Claude and Your Reference Guides Are Out of Sync
+
+Most wasted sessions in Google's creative suite begin before you submit a single prompt: both AI assistants and online tutorials conflate distinct Google apps, teach features tied to shut-down checkpoints, and skip silent technical limits that derail generations.
+
+Two structural realities follow directly from this churn. First, Google's model lifecycle inside consumer apps now turns over in months rather than years: **Imagen 4** shut down on August 17, 2026; **Veo 3.1** preview endpoints closed in the Gemini API on October 22; **Veo Extend** retired from Flow on November 5; and **Veo 3.1 Fast, Veo 3.1 Quality, and Omni Flash 1.1** were retired from Flow on December 5 (with Google feature rollouts occasionally taking several days to propagate across all accounts). On December 22, **Nano Banana Pro** left Google Flow as well. Any prompt library or LLM coaching anchored to mid-2026 model names will predictably steer you into deprecated settings or obsolete credit assumptions.
+
+Second, auditing your nine uploaded reference transcripts against Google's official December 2026 documentation exposes serious inaccuracies and newly broken instructions inside the very tutorials creators rely on.
+
+| Reference Guide Audited | Claim or Workflow Shown in Guide | Verified Reality (as of Dec 24, 2026) | Practical Impact on Your Results |
+| :--- | :--- | :--- | :--- |
+| **Founder Film / "Agent OS" Guide** & **12-Feature Comedy Walkthrough** | Repeatedly calls `flow.google.com` **"Google Vids"** throughout (while the comedy walkthrough slips into saying "Google Vids" in its opening hook before switching to "Flow"). | **`flow.google.com` is Google Flow** (shot-level studio); **`vids.new` is Google Vids** (Workspace presentation editor). | Searching help docs or asking Claude about "Google Vids" surfaces Workspace timeline documentation instead of Flow's asset grid, Ingredients, or credit mechanics. |
+| **Updated Flow Interface Walkthrough** | Claims Flow image generation is **"100% unlimited and totally free"** and advises leaving **Flow Agent** turned on at all times. | Flow images cost **0 credits**, *not* unlimited—Google enforces rolling **24-hour quotas** (20/day NB3 1K and 0/day NB3 2K on Free). Leaving Flow Agent on authorizes it to rewrite prompts and—if confirmation is toggled to `Never`—spend credits automatically. | Sudden unexplained daily blocks, unwanted prompt expansion on carefully art-directed shots, or accidental credit burn. |
+| **Official Flow Walkthrough (Reed)** & **Character Poster Demo** | Uses **Nano Banana Pro** for Frames/Posters; Reed highlights post-generation **Insert, Camera Control, and Extend** without ordering constraints. | **Nano Banana Pro retired from Flow on Dec 22, 2026**. Insert, Remove, and Camera Control **cannot** run on extended clips (and text edits cap at 15s). | Looking for a removed model in the picker, or extending a clip first and permanently locking out object/camera edits. |
+| **3D Bottle Commercial Tutorial ("Hydrox")** | Copies ChatGPT prompts into Flow for logo placement and four scenes, then animates each scene directly without Ingredients or 360p testing. | Succeeds mainly on isolated studio bottles; omits Flow's **Look Line**, `@` reference locking, **Keep Clauses**, and 360p drafting. | On complex subjects, people, or multi-angle campaigns, unanchored prompts produce label drift, face morphing, and steep 720p credit loss. |
+| **Flow Music Full-Length Video Walkthrough** | Generates a 4-minute full-song music video directly inside Flow Music for **>3,000 credits**. | Caps inputs at **2 reference images**, lacks reliable lip sync and player scrubbing, and provides **zero post-generation editing**. | Huge single-click credit loss with no way to repair a broken scene—far worse than exporting stems from Flow Music and editing shots separately. |
+| **Gemini App, Flow Layering & AI Studio Web Guides** | Demonstrates Nano Banana 3 `Select`, `@` Styles, Flow's 6-layer `Image Extract`, and AI Studio's `nano-banana-parallax` + `gemini-frontend-design` skills. | **Accurate and current**, with clear billing gates: `Image Extract` and `SVG Editor` require **paid Plus/Pro/Ultra** on desktop web; **Gemini 4 Neon** and **Nano Banana 3 API** have **no free API tier**. | High-leverage workflows that reliably work today once matched to the right Google surface and tier. |
+
+### Separating Google's Engines from Google's Surfaces
+
+To eliminate interface confusion permanently, separate **the underlying generative model (the engine)** from **the application hosting it (the surface)**. Google deploys the same core engines—**Nano Banana 3** for images, **Omni Flash 1.2** and **Veo 3.1** for video, and **Lyria 3.5 / 4** for music—across six different products, each imposing its own resolution limits, editing controls, and billing rules.
+
+| Google Surface & URL | Primary Purpose | Active Image Engines | Active Video / Audio Engines | Unique Strengths | Hard Limitations to Watch |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Google Flow** (`flow.google.com` / Labs) | Dedicated AI filmmaking & visual design studio | Nano Banana 3, 2.1, 2 Lite | Omni Flash 1.2, Veo 3.1 Lite | Asset grid & collections, `@` characters & saved voices, Frames/Ingredients, 8 NB3 Flow Tools, Scenebuilder, 4K video / 8K image upscaling (Ultra) | Rolling daily image quotas; doubled 720p Omni credit costs on 8–10s clips; no Veo 3.1 Quality/Fast; peak-hour Free video blocks |
+| **Gemini App** (`gemini.google.com` & Mobile) | Conversational all-rounder & rapid image creation | Nano Banana 3 (18+); older NB models (<18) | Video on paid plans only; Lyria 3.5 tracks & Ultra Lyria 4 preview | Explore templates, animated GIFs, click-to-Select + hover-dot targeting, Resize outpainting, shareable `@` Brand Styles in Library, up to 10 outputs/prompt (Pro/Ultra) | No SVG layers, no binary masks, no 6-layer Image Extract, no 5-object batch queue, no direct 8K upscaling, and no video model picker |
+| **Google Pics** (`pics.new`, Docs & Slides) | Collaborative Workspace visual editor | Nano Banana 3 (upgraded Dec 8–15, 2026) | None (images only) | Real-time layer detachment (move/resize/rotate/crop + re-blend lighting/shadows), Drive sharing permissions, inline Docs/Slides hand-off | Requires paid **AI Pro/Ultra** or Workspace Business/Enterprise Standard+; new NB3 layer features initially English-only |
+| **Google Vids** (`vids.new` / Workspace) | Workplace explainer, training & presentation video editor | Nano Banana integration (eligible Workspace/AI tiers) | Omni 1.2 Flash (upgraded Nov 5, 2026); Veo 3 | Generated clips drop directly into a scene timeline; per-scene AI voiceovers; personal talking avatars; free access for personal accounts | Designed for workplace explainers rather than shot-by-shot cinema; no Flow model selector or Ingredients studio |
+| **Google Flow Music** (`flowmusic.app`) | Dedicated AI songwriting, stems & DAW studio (ex-ProducerAI) | Cover art / image reference uploads | Lyria 3.5 (Free–Pro), Lyria 4 (Dec 15 launch / Ultra); Veo/Omni music videos | Hum-to-track recording, free unlimited MP3/WAV/M4A & stem downloads, VST3/AU DAW plugin exports via Spaces, bundled with AI Plus/Pro/Ultra | Music videos burn 1,500–3,000+ credits with poor lip sync and zero editing; avoid unrelated lookalike domains (`flow-music.app`, `flowmusic.io`) |
+| **Google AI Studio / Gemini API & Vertex AI** (`aistudio.google.com`) | Developer prototyping, deterministic APIs & web apps | `gemini-nano-banana-3`, `2.1`, `2 Lite` | `gemini-omni-1.2-flash`; **GA Veo 3.1** on Vertex AI (`veo-3.1-generate-001`) | Pixel-locked binary hard masks, `thinking_level` control, native 8K & single-turn SVG API, 3D depth/normals, 50% Batch discount, **retains Veo 3.1 Quality through at least May 2027** | **No free API tier** for NB3, Gemini 4 Neon, or Lyria 4; requires paid billing and SDK setup (`v1beta`) |
+
+---
+
+## Deep Audit of Google Image Generation: Mastering Nano Banana 3
+
+Because image generation is both your primary focus and the prerequisite for controllable AI video—every dependable animated shot starts with a locked reference keyframe—mastering **Nano Banana 3** gives you the highest return in Google's entire ecosystem. Launched on December 8, 2026 under API ID `gemini-nano-banana-3`, Nano Banana 3 succeeds **Nano Banana Pro** (retired from Flow December 22) and shifts image creation from generating flat bitmaps to manipulating **spatially segmented, layered design assets**.
+
+### The Active Nano Banana Lineup and Honest Quality Trade-Offs
+
+| Model Name & API ID | Status (Dec 24, 2026) | Resolutions & Aspect Ratios | Reference Image Cap | Standard API Cost / Image (Batch -50%) | Best Use Case & Honest Weaknesses |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nano Banana 3** (`gemini-nano-banana-3`) | **Active Flagship** (Released Dec 8, 2026) | 1K, 2K, 4K, **8K** (~67 MP); **14 preset ratios** (`1:1` through `1:8`, `8:1`, `21:9`) + custom API dimensions | Up to **14** in Flow & API (text, image, video inputs) | 1K: $0.0336; 2K: $0.0504; 4K: $0.113; 8K: $0.3402 | **Google's strongest model for production control:** native RGBA transparency, 3–6 layer splits, object isolation, HEX/font targeting, editable SVGs. *Caveat:* Creators report waxy/over-processed skin or dropped art-style cues when fed vague tag prompts. |
+| **Nano Banana 2.1** (`gemini-nano-banana-2.1`) | **Active Standard** (Released Oct 6, 2026; built on Gemini 3.6 Flash) | 1K, 2K, 4K; supports extreme panoramic ratios (`1:4`, `4:1`, `1:8`, `8:1`) with fixed tiling seams | Up to **14** (10 objects + 4 characters) | Parity with NB3 for 1K–4K ($0.0336 / $0.0504 / $0.113) | High-volume daily workhorse (shares 400–1,000/day Flow pool). *Caveat:* Users frequently report NB 2.1 taking unrequested liberties and losing facial consistency relative to NB3 and retired Pro. |
+| **Nano Banana 2 Lite** (`gemini-3.1-flash-lite-image`) | **Active Budget** (Released Jun 30, 2026) | 1K primary (engineered for speed and scale) | **Not optimized** for multi-ref or multi-turn sequential editing | $0.0336 at 1K (API) | Rapid concept thumbnails and rough composition exploration before moving winning layouts to NB3. |
+| **Nano Banana Pro** (`gemini-3-pro-image`) | **Retired from Flow Dec 22, 2026** (Still on API & third-party routers) | 1K, 2K, 4K; 10 ratios | Up to **10** per official AI Studio specs (6 objects + 4 characters) | $0.134 (1K/2K); $0.24 (4K) | Formerly prized for dense factual diagrams and grounded photographic realism; vocal `r/GoogleFlow` users lament its removal from Flow. |
+
+### What Lives Where: Gemini App vs. Google Flow Tools vs. AI Studio API
+
+- **Gemini App (`gemini.google.com` and mobile, free 18+):** Preset galleries (Featured, Restyle, Design, Visualise, Creators, Animate/GIFs), up to 4 images/prompt on Free (10 on Pro/Ultra), inline editor (Describe, Restyle, Select with hover-dots, Resize outpainting, Erase), and **Library → Styles** for reusable `@stylename` brand kits (keeping Reference Images separate from Assets). Omits SVG layers, 6-layer extraction, binary hard masks, and 5-object queued batch edits.
+- **Google Flow (`flow.google.com`, desktop web):** Hover-to-highlight objects for Edit, Color (#HEX/picker/eyedropper), Remove, Extract (transparent PNG), or Remove Background. Queue up to **5 object edits** in one pass. **Tools → Templates** adds 8 dedicated NB3 mini-apps (requiring paid Plus/Pro/Ultra):
+  1. **Image Extract:** Splits a flat photo into up to 6 independent transparent PNG layers + inpainted backdrop + 3D Explode slider.
+  2. **SVG Editor:** Converts raster layouts into layered editable `.svg` vectors with live text.
+  3. **Blueprint Editor:** Reconstructs a room photo into an editable 2D floor plan + 3D wireframe.
+  4. **Sticker Maker:** Transparent die-cut stickers with border, tilt, finishes, and peel animations.
+  5. **Image Brush:** Extracts any object into a paintable brush.
+  6. **Collage:** Cuts out subjects across uploaded photos into tactile layouts.
+  7. **Form Fill:** Packs custom typography/imagery inside an object silhouette in 3D materials.
+  8. **Parallax Poster:** Decomposes a static 2D poster into depth planes with per-layer motion.
+- **Google AI Studio / Paid Gemini API (`gemini-nano-banana-3`):** Requires `google-genai >= 3.8.0`, `api_version="v1beta"`, `300_000 ms` timeout. Unlocks pixel-locked binary hard masks, `thinking_level` (`minimal`, `medium`, `high`), native 4-channel RGBA transparency (`background="transparent"`, `image/png`), direct multi-turn upscaling (`task="upscale"`), single-turn `task="svg_layering"`, and 3D depth/normals. For 3D scroll websites, install `npx skills add google-gemini/demolab` (`gemini-frontend-design` + `nano-banana-parallax`).
+
+### The Nano Banana 3 Prompting Playbook
+
+1. **Write a Narrative Scene Brief, Leading With Your Non-Negotiable Element:** `[Subject] + [Action] + [Location/Context] + [Composition] + [Style & Lighting]`. Move your most important constraint to the front. Use concrete counts and explicit camera/lighting cues.
+2. **Use Positive Framing:** Describe what should occupy the frame rather than banning objects, reserving negatives for clean exclusions (`"no logos, no extra text, no cast shadow"`) and targeted removals.
+3. **End Every Edit With an Exhaustive Keep Clause:** State one unambiguous change and name everything that must remain frozen (`"Keep the walls, window light, rug, pillows, and camera angle identical. Change nothing else."`).
+4. **Number Every Reference Image and Assign One Role Each:** Specify what to extract and what to ignore from Image 1, Image 2, etc. (up to 14). Use the **Anonymization Trick** for real people if needed.
+5. **Pair Prompts With Matching Tool Modes:** For transparent cutouts, toggle transparency on (`PNG`, never `JPEG`), omit floor/plinth words, never write `"checkerboard"` or `"white background"`. For layer decomposition, set `thinking_level="high"`.
+6. **Branch Short From an Approved Master and Upscale Last:** Draft at 1K (or 2K for dense text), branch variations in 1–2 hops from the approved master, and upscale to 4K/8K only at final sign-off.
+
+---
+
+## Deep Audit of Google Video Generation: Why Flow Videos Go Wrong
+
+### The Post–December 5 Video Lineup
+
+| Video Model & Surface | Status (Dec 24, 2026) | Clip Lengths & Resolutions | Key Modes & Reference Caps | Pricing / Credit Rate | Where It Works vs. Where It Fails |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Gemini Omni 1.2 Flash** (`gemini-omni-1.2-flash`) | **Primary Active Engine** (GA Nov 5, 2026) | **3–10s** (Free) or **3–15s** (Paid) at 360p / 720p; upscale to 1080p (Paid) or 4K (Ultra); 24 FPS | Text, Frames (3–10s First+Last; up to 15s Single Start), Ingredients (up to 6 ref images), Video-to-Video Edit (≤15s, 3 turns), Omni Extend (+3–10s up to 30s, Paid web-only), Custom Voices | **Flow:** 1 cr/s (360p) or 3 cr/s (720p) up to 10s; **2 cr/s (360p) or 6 cr/s (720p) for seconds 11–15**. **API:** $0.07/s (720p) | **Works for:** Talking heads, single-take 15s product/UGC spots, conversational edits. **Fails on:** Aggressive moderation false positives, prompt "re-imagining," complex physics, dark outfits, doubled 8–10s 720p Flow credit cost. |
+| **Veo 3.1 Lite** | **Active Budget Baseline** | Fixed **4s, 6s, or 8s** at **720p only** (Ingredients locked to 8s) | Text, First Frame, First+Last Frame, Ingredients (8s only). **No video editing, no Extend, no 360p draft mode** | **Flow:** Flat **10 cr/clip** (Free/Plus/Pro), **5 cr/clip** (Ultra), **0 cr** (Ultra 20x Lower Priority). **API:** $0.05/s | **Works for:** Low-cost motion drafts, action beats, **bypassing Omni 1.2's over-sensitive moderation filters**. **Fails on:** Subtle acting/dialogue, fine facial retention, shots >8s. |
+| **Veo 3.1 Quality & Fast** (`veo-3.1-generate-001`) — *Vertex AI Only* | **Retired from Flow Dec 5**, **STILL GA on Vertex AI** through at least **May 4, 2027** | **4s, 6s, or 8s**; native **720p / 1080p**, 4K on Quality; 24 FPS; supports Extend | Text, Image-to-Video, First+Last Frame, Reference Assets (8s), Audio, C2PA | **GCP:** $0.20/s (silent), **$0.40/s** (w/ audio or 4K silent), **$0.60/s** (4K w/ audio) | **Developer escape hatch** when commercial deliverables demand native 1080p Veo 3.1 textures/physics. Expensive at scale ($3.20 per 8s audio take). |
+
+### Five Recurring Failure Modes & Silent Traps
+1. **Silent prompt "re-imagining" & loss of Thinking Mode** on Omni 1.2 Flash.
+2. **Aggressive moderation false positives** on Omni 1.2 (often bypassed by switching to Veo 3.1 Lite).
+3. **Physics, pose stiffness, and wardrobe morphing** (simpler, solid-color wardrobe holds better).
+4. **Voice timbre drift** across scenes, and **uploaded video speech editing is globally blocked**.
+5. **Browser previews don't always match downloaded MP4 masters**—always inspect local downloads.
+- **Edit-Before-Extend Law:** Complete all text-based video edits (≤15s, max 3 turns) **before** running Omni Extend (extending disables Insert, Remove, and Camera Control).
+- **Mode Constraints:** First+Last Frame caps at 3–10s; `@Voice` works strictly in Video → Ingredients mode on Omni 1.2.
+- **Flow Agent:** Set `Confirm before generating = Always` so it cannot spend credits unapproved.
+
+### High-Control Video Prompting Protocol
+`[Cinematography: shot size, angle, lens, ONE camera move] + [Subject: specific traits & simple wardrobe] + [Action: ONE visible beat] + [Context: setting, time, weather] + [Style & Audio: verbatim Look Line + short quoted dialogue / SFX / Ambience]`
+
+1. One camera move and one action per clip.
+2. Paste an identical **Look Line** word-for-word across every scene.
+3. Supply clean, segmented Ingredients on plain/transparent backgrounds.
+4. Ban on-screen text and logos from video generations (add in CapCut/Premiere/Vids).
+5. Keep dialogue brief and structured (`SFX:` and `Ambient noise:`).
+6. Run immediate A/B fallbacks on **Veo 3.1 Lite** whenever Omni 1.2 blocks or freezes.
+
+---
+
+## Credit Economics, Quotas, and South African Pricing Audit (Dec 2026)
+
+| Plan Tier | South Africa Price | US List Price | Flow Video Credits (Monthly + Daily) | Monthly Pool Capacity (8s 720p Omni / 10s 360p→1080p) | Flow Music & Storage | Key Image & Video Unlocks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Free** | **R0/mo** | $0/mo | 0 monthly + **50/day** (no rollover) | Daily only: **2× 8s 720p** or **5× 10s 360p** (no 1080p upscale) | Flow Music Free; 15 GB | NB3 1K (20/day), 2K upscale, Omni ≤10s, Veo 3.1 Lite (10 cr). **Video restricted 16:00–19:00 SAST peak.** |
+| **Google AI Plus** | **R104.99/mo** | $4.99/mo | **200/mo** + 50/day | **8× 8s 720p** or **20× 10s 360p→1080p** | Flow Music Starter (3,000 cr/mo); 400 GB | **Lowest-cost image unlock:** NB3 2K (75/day), NB3 Flow Image Tools, Omni 15s, Extend, **0-cr 1080p upscale**, no peak blackout. |
+| **Google AI Pro** | **R429.99/mo** | $19.99/mo | **1,000/mo** + 50/day | **41× 8s 720p** or **100× 10s 360p→1080p** | Flow Music Plus (10,000 cr/mo); 5 TB; YT Premium Lite | Gemini 4 Neon, Google Pics w/ NB3, expanded AI Studio limits, Google One AI credit top-ups, Antigravity. |
+| **Google AI Ultra 5x** | **R1,859.99/mo** | $99.99/mo | **10,000/mo** + 50/day | **416× 8s 720p** or **1,000× 10s 360p→1080p** | Flow Music Member (30,000 cr/mo + Lyria 4); 20 TB; YT Premium Family | 4K video upscale (50 cr), 4K & 8K image upscales, 600/day NB3 1K, 5-cr Veo 3.1 Lite, 60s Flow Agent preview, Gemini 4 Carbon, $40/mo API credits. |
+| **Google AI Ultra 20x** | **R4,299.99/mo** | $199.99/mo | **25,000/mo** + 50/day | **1,041× 8s 720p** or **2,500× 10s 360p→1080p** | Flow Music Member (30,000 cr/mo + Lyria 4); 30 TB; YT Premium Family | **0-credit Veo 3.1 Lite** (Lower Priority mode) and $100/mo API credits. |
+
+- **South Africa notes:** All primary surfaces are officially supported in South Africa (18+). Free video is restricted during 16:00–19:00 SAST peak. South African accounts are exempt from mandatory visible watermarks (SynthID & C2PA remain embedded). Manually tick "Google One benefits" on first sign-in to `flowmusic.app`.
+
+---
+
+## Action Plan & Copy-Paste "Reality Patch" for Claude
+
+### Blueprint 1: Precision Image Production Pipeline
+1. Lock your brand system in Gemini App (`Library → Styles` as `@yourbrand`).
+2. Draft and isolate at 1K–2K using full-sentence briefs and Keep Clauses.
+3. Separate layers or vectors inside Google Flow (`Image Extract` / `SVG Editor`).
+4. Escalate to paid Gemini API Batch mode for deterministic masks, `thinking_level="high"`, or native 8K.
+
+### Blueprint 2: Defensive Hybrid Video Workflow
+1. Pre-visualize at 0 video credits in Flow's `Storyboard Studio`.
+2. Lock Characters (simple wardrobe) and a verbatim Look Line.
+3. Verify settings before generating (Flow Agent confirmation = Always; ≤10s base clips).
+4. Draft at 360p and upscale keepers to 1080p for 0 credits; fallback to Veo 3.1 Lite on blocks/stiffness.
+5. Enforce Edit-Before-Extend sequencing.
+6. Finish sound (Flow Music stems / Mondo Sonico) and typography outside Flow.
+
+### Blueprint 3: When NOT to Use Google Flow
+- UI demos / animated charts / crisp vector logos: render from code with Claude Code.
+- Workplace explainers / slide-based narration: Google Vids (`vids.new`).
+- Commercial hero shots where Omni 1.2 fails: Vertex AI (`veo-3.1-generate-001`), Kling 4.0, Seedance 2.5, or Runway Gen-4.5.
+- Back up important Flow projects via **Google Takeout**.
+"""
+
+claude_patch_md = """# Reality Patch for Claude / Claude Code (Google Media Stack — Dec 2026)
+
+Paste this at the start of any Claude session involving Google Flow, Nano Banana, Veo, or Omni:
+
+1. **Active Models Only (Dec 2026):** Never recommend retired models (**Imagen 4**, **Nano Banana Pro** in Flow, **Veo 3.1 Fast/Quality** in Flow, **Veo Extend**, or **Omni Flash 1.1**). Inside Google Flow, the active video models are **Omni Flash 1.2** (`gemini-omni-1.2-flash`) and **Veo 3.1 Lite**; active image models are **Nano Banana 3** (`gemini-nano-banana-3`), **2.1**, and **2 Lite**.
+2. **Distinct Google Surfaces:** Never conflate **Google Flow** (`flow.google.com`) with **Google Vids** (`vids.new`) or **Google Pics** (`pics.new`).
+3. **Hard Flow Video Constraints:** Omni 1.2 Flow rates are 1 cr/s (360p) and 3 cr/s (720p) up to 10s, doubling to 2 cr/s and 6 cr/s for seconds 11–15; 1080p upscaling is 0 credits for 1–10s on paid plans. First+Last frame interpolation caps at 10s; saved voices work strictly in Ingredients mode; all video edits (≤15s, max 3 turns) must happen before Omni Extend; uploaded video speech editing is globally blocked.
+4. **Hard Nano Banana 3 & API Rules:** Write full narrative sentences (no keyword soup), use positive framing, number reference images with one explicit role each (up to 14), specify exact HEX codes and quoted copy, and end every edit with a Keep Clause. For API code, use `google-genai >= 3.8.0`, `api_version="v1beta"`, `300_000 ms` timeout, `thinking_level="high"` for 3–6 layer splits, and `background="transparent"` with `image/png` (never JPEG). For interactive 2.5D web builds, install Google's DemoLab skills via `npx skills add google-gemini/demolab` (`gemini-frontend-design` and `nano-banana-parallax`).
+"""
+
+with open("Google_Video_and_Image_Audit_2026-12-24.md", "w", encoding="utf-8") as f:
+    f.write(report_md)
+
+with open("Claude_Reality_Patch_Dec_2026.md", "w", encoding="utf-8") as f:
+    f.write(claude_patch_md)
+
+zip_name = "Google_Video_and_Image_Audit_2026-12-24.zip"
+with zipfile.ZipFile(zip_name, "w", zipfile.ZIP_DEFLATED) as zf:
+    zf.write("Google_Video_and_Image_Audit_2026-12-24.md")
+    zf.write("Claude_Reality_Patch_Dec_2026.md")
+
+print("Created:", zip_name, "Size:", os.path.getsize(zip_name), "bytes")
+
