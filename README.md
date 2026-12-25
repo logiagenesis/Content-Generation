@@ -7,6 +7,8 @@ Last updated: 2026-12-24, 19:50 (Africa/Johannesburg).
 
 ## Where things stand right now
 
+- **2026-12-25: v1 and v2 are both rejected.** Every ring in them is physically impossible: the band is shown as an open circle while the stone face is turned to the camera, which would be a bent ring. The stills were wrong, so every video frame is wrong. See rules 50 to 52. The line below that says images are "working" is therefore false for ring geometry.
+
 - **Images: working.** Nano Banana 3 in Flow makes accurate, good-looking product stills from the real ring photos, at no credit cost.
 - **Video v1: rejected.** Claude delivered a 26-second De Wet video (8 rings, 720p). Dennis called it "a slideshow", and he is right: each ring barely moved and the changes between rings were slides. Kept in `06 Videos` as the example of what not to do.
 - **Video v2: delivered 19:50.** `06 Videos/v2 - real motion - De Wet 8 rings 720p with music and logo.mp4`. Seven 720p clips with real camera travel between rings (start frame + end frame per clip), Flow's sound removed, music made in the Gemini app, real logo at the bottom throughout plus an end card. Known faults: clip 4 has a messy middle with a stray ghost ring, clip 6 ends on a star flare, 720p only. Not yet judged by Dennis.

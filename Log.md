@@ -50,3 +50,8 @@
 - 19:30 to 19:50: v2 made after Dennis asked for real motion, better sound and the logo. Seven 720p clips with start
   and end frames (84 credits), music generated in the Gemini app, logo overlay and end card added with ffmpeg.
   Everything also pushed to github.com/logiagenesis/Content-Generation (public repo) at Dennis's request.
+- 2026-12-25 08:24: Dennis rejected v1 and v2 outright: every ring is physically impossible (band seen as an open circle
+  with the stone face turned to the camera = a bent ring). He is right; checked against the stills and the real VB834
+  photo. Cause: the still prompt said "standing upright" and re-posed the ring. Rules 50 to 52 added. One corrected
+  still of ring 8 made in Flow with a keep-the-pose prompt (0 credits). Claude then stopped: Dennis's screenshot shows
+  another tool (Flow Studio, DeWet-v4 fix) already redoing the rings in the same Flow account.

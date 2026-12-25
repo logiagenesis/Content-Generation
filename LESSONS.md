@@ -2,6 +2,10 @@
 
 Seen first-hand in Dennis's account (Google AI Pro) unless marked otherwise.
 
+## Bigger than the big one (2026-12-25)
+
+All 8 stills showed rings that cannot exist: band seen as an open circle, stone face turned to the camera. The prompt said "standing upright", the model re-posed the ring and bent it, and Claude passed the result because the design was recognisable. Check the geometry first. Keep the real photo's pose; change only the surroundings. Rules 50 to 52.
+
 ## The big one
 
 The first video came out as a slideshow because the prompts asked for one. Every prompt said "the silk and the light stay still" and "the camera glides... the ring slides out of frame". The model did exactly that. Video models move what you tell them to move. To get video, describe motion: what the camera does through space, what the product does, what the light and fabric do.
