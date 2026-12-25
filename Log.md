@@ -55,3 +55,5 @@
   photo. Cause: the still prompt said "standing upright" and re-posed the ring. Rules 50 to 52 added. One corrected
   still of ring 8 made in Flow with a keep-the-pose prompt (0 credits). Claude then stopped: Dennis's screenshot shows
   another tool (Flow Studio, DeWet-v4 fix) already redoing the rings in the same Flow account.
+- 2026-12-25 08:27 to 08:56: 8 corrected stills (real pose, 0 credits), then v3 video from them (84 credits) after Dennis
+  said not to stop. Rings hold their real pose in every clip on the frame sheets. One ghost fade at the start of clip 2.

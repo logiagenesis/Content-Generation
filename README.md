@@ -7,6 +7,7 @@ Last updated: 2026-12-24, 19:50 (Africa/Johannesburg).
 
 ## Where things stand right now
 
+- **2026-12-25 08:56: v3 delivered.** `06 Videos/v3 - real rings real motion - De Wet 8 rings 720p.mp4`. Built from 8 new stills that keep each ring in the pose of its real product photo (`07 Stills`), with camera moves that never circle a ring. Not yet judged by Dennis.
 - **2026-12-25: v1 and v2 are both rejected.** Every ring in them is physically impossible: the band is shown as an open circle while the stone face is turned to the camera, which would be a bent ring. The stills were wrong, so every video frame is wrong. See rules 50 to 52. The line below that says images are "working" is therefore false for ring geometry.
 
 - **Images: working.** Nano Banana 3 in Flow makes accurate, good-looking product stills from the real ring photos, at no credit cost.

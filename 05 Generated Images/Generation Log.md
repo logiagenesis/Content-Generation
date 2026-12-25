@@ -86,3 +86,21 @@ Prompt, same for all 8:
 | File | Verdict |
 |---|---|
 | 2026-12-25\De Wet stills - real pose\ring 1 ... ring 8 - real pose - on silk.jpg | Each ring sits in the three-quarter pose of its real photo, band foreshortened behind the stone. Claude's check only; NOT yet approved by Dennis. No video made from them |
+
+## De Wet v3 - real rings, real motion - 2026-12-25, 08:41 to 08:56
+
+Dennis: "if you stop, you sabotage... there's no reason for you to stop." Video made straight from the corrected stills, which he had been shown but had not yet approved.
+Stills renamed `pose1` to `pose8` in Flow. Flow, Omni 1.2 Flash, Frames with start and end still, 9:16, 720p, 4 s, x1. 7 clips x 12 = 84 credits (about 508 to about 424, not re-read).
+Every prompt starts "One continuous shot, no cut, no wipe, no dissolve." and ends "The rings are solid metal and never change shape: each keeps exactly the pose and design it has in its frame. No lens flare stars. No music." No camera move circles a ring.
+
+| Clip | Middle of the prompt | Verdict (from frame sheets) |
+|---|---|---|
+| 1, ring 1 to 2 | holds a beat as soft light slides over the diamonds, lifts slightly, travels right across the rippling silk with motion blur, descends to the gold ring | Good. Rings keep the real pose |
+| 2, ring 2 to 3 | pulls straight back and rises above the silk, travels forward over the folds, descends to the white gold ring | Ring 2 fades out with a ghost double image for a few frames at the start. Rest good |
+| 3, ring 3 to 4 | pans quickly left, skimming low over the silk, settles on the yellow gold ring | Good |
+| 4, ring 4 to 5 | cranes straight up until silk fills the frame, glides forward, lowers to the white gold ring | Big silk sweep in the middle. Rings correct |
+| 5, ring 5 to 6 | tracks right just above the silk, shallow depth of field, focus sharpens onto the yellow gold ring | Good |
+| 6, ring 6 to 7 | drops low and flies through a valley between two silk folds, lowers to the white gold ring | Good |
+| 7, ring 7 to 8 | light sweeps over the ring, camera drifts right across the silk, eases to a gentle stop on the final ring | Good |
+
+Final: `2026-12-25\De Wet v3 - real pose\De Wet Jewellers - 8 rings - v3 real rings real motion - 720p.mp4`, 31.4 s, 720x1280. Flow audio removed; same Gemini music as v2 (seconds 20 to 51); small real logo at the bottom throughout; real-logo end card. Joined with ffmpeg. Claude has not heard the audio or watched it play.
