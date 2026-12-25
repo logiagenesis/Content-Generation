@@ -74,3 +74,15 @@ Flow, Omni 1.2 Flash, Frames with start AND end still, 9:16, 720p, 4 s, x1. 7 cl
 | clips\clip 7 - ring 7 to 8 | Good. Blurry mid-move, settles on ring 8 |
 | music - Gemini - Silk and Stone - 60s.mp3 | Made in the Gemini app from a text request. Seconds 20 to 51 used. Claude cannot hear it; chosen by loudness shape only |
 | De Wet Jewellers - 8 rings - v2 real motion - 720p.mp4 | 31.4 s. Clips joined end to start (shared frames), Flow audio removed, Gemini music added, small real logo at the bottom throughout, real-logo end card. Joined with ffmpeg |
+
+## Corrected stills - real pose - 2026-12-25, 08:27 to 08:37
+
+Reason: every still of 2026-12-24 showed a physically impossible (bent) ring. Flow, Nano Banana 3, 9:16, 2K, High, x1, 0 credits. Reference: the real product photo of each ring (uploads `ring1`, `ring2_VB1104...` to `ring8_VB834...`).
+
+Prompt, same for all 8:
+
+> Use the attached product photo of the ring. Keep the ring exactly as it is photographed: the same viewing angle, the same pose, the same proportions and the same relationship between the stone and the band. Do not rotate, re-pose, bend or redraw any part of the ring. Change only its surroundings: the ring now rests in that same pose on soft folds of ivory silk, with deep navy silk behind falling into shadow, a natural contact shadow under the band, soft key light from the upper left. Vertical 9:16, ring centred and large. No petals, no text.
+
+| File | Verdict |
+|---|---|
+| 2026-12-25\De Wet stills - real pose\ring 1 ... ring 8 - real pose - on silk.jpg | Each ring sits in the three-quarter pose of its real photo, band foreshortened behind the stone. Claude's check only; NOT yet approved by Dennis. No video made from them |
