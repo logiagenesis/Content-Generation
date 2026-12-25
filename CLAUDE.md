@@ -47,7 +47,9 @@ Then, when needed: `LESSONS.md`, `DOCUMENTATION LINKS.md`, `SESSION ACCOUNT.md`,
 - Flow MCP: `C:\Users\Dennis\flow-mcp`. Its output lands in `C:\Users\Dennis\flow-mcp-out`.
 - All 77 real ring photos: `...\Claude\05 Generated Images\2026-12-25\real iPhone photos` and
   `...\2026-12-25\real iPhone photos - VB834`.
-- Keep this git repo on the C: drive, not inside the Google Drive folder.
+- This repo's folder: `G:\Shared drives\Google Desktop\Content Generation\Content-Generation`. Dennis works from Google
+  Drive, so keep it there. Push to GitHub after each piece of work, so a Drive sync problem can never lose anything.
+- If git says "dubious ownership" in that folder, run the `git config --global --add safe.directory` command it prints.
 
 ## This repo is public
 
