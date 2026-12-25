@@ -3,7 +3,9 @@
 Model for video: Omni 1.2 Flash. Model for images: Nano Banana 3. All 9:16.
 Earlier De Wet prompts (the petal versions) are in `01 Evidence`.
 
-## Product still - WORKS (0 credits)
+## Product still - REJECTED 2026-12-25: "standing upright" bent the rings
+
+Do not reuse. See rules 50 and 51. The keep-the-pose prompt that replaced it is in the Generation Log under "Corrected stills - real pose".
 
 Settings: Image, Nano Banana 3, 9:16, 2K, High, x1. `@ringN` is the uploaded real product photo.
 
@@ -35,7 +37,7 @@ Why it failed: "stay still" and "slides out of frame" are instructions for a sli
 
 > A woman's elegant hand with natural short nails reaches in from the right, gently picks the ring up off the silk between thumb and forefinger and lifts it toward the camera, turning it slowly so the diamonds flash. The silk shifts where the ring was. The camera follows the ring upward, background falls out of focus. Keep the ring's design exactly the same. No lens flare stars. Sound: soft fabric rustle, no music.
 
-## v2 video - in progress (Frames, start + end still, 720p, 4 s, 12 credits each)
+## v2 video - REJECTED 2026-12-25, built on bent rings (Frames, start + end still, 720p, 4 s, 12 credits each)
 
 Every prompt starts with "One continuous shot, no cut, no wipe, no dissolve." and ends with "Both rings keep their exact design. No lens flare stars. No music."
 
@@ -47,7 +49,7 @@ Every prompt starts with "One continuous shot, no cut, no wipe, no dissolve." an
 6. Ring 6 to 7: The camera drops low and flies forward through a valley between two tall folds of ivory silk, the fabric brushing past both sides of the lens, then bursts out into the open and rises to a close-up on the white gold ring as a highlight runs along its stones.
 7. Ring 7 to 8: The camera glides in a slow arc around the white gold ring as light sweeps over it, then drifts away across the rippling ivory silk and curves in toward the final two-tone ring, slowing down gracefully and coming to a gentle stop in a close-up.
 
-Clips 2 to 7 had not been checked when this file was written.
+All seven clips were finished and joined. Verdict per clip is in the Generation Log.
 
 ## Gemini app
 

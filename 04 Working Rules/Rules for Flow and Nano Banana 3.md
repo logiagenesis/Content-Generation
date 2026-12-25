@@ -1,5 +1,7 @@
 # Rules Claude follows for Google Flow and Nano Banana 3
 
+**Rules 50 to 58 (25 December) win where they clash with earlier ones.** Rules 13, 31, 40, 41 and 47 led to rejected videos when followed on their own.
+
 Facts as read 24 Dec 2026. Sources in `02 Reports\Verified Facts - 2026-12-24.md`. Re-check monthly.
 Replaces the earlier draft.
 
@@ -77,7 +79,7 @@ Source: `02 Reports\What Google Teaches - read first-hand 2026-12-24.md`. Read i
 45. Upscale is to 720p on this account: free to 10 s, then 1 credit a second. Tool renders labelled "4K" are stretched 360p.
 46. Every generated file is downloaded to `05 Generated Images\<date>` and gets a line in `Generation Log.md` the moment it exists. Download one file at a time through Flow's own menu, or as one zip. Never fire many downloads at once.
 
-47. For a multi-product video: make one matched still per product first (free), then one 3 s Frames clip and one 3 s Extend per further product with that product's still as the reference. At 720p that is 9 credits per product and it worked first time 8 out of 8.
+47. **SUPERSEDED by rules 53 to 57. This made the rejected v1 slideshow.** For a multi-product video: make one matched still per product first (free), then one 3 s Frames clip and one 3 s Extend per further product with that product's still as the reference. At 720p that is 9 credits per product and it worked first time 8 out of 8.
 48. Extend keeps working past 15 s. Text edits do not ("Videos longer than 15s can't be edited"), so fix anything before the take passes 15 s.
 49. Put the logo on outside Flow from the real logo file. Do not ask Flow to draw it.
 
