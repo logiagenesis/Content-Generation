@@ -52,3 +52,11 @@ Clips 2 to 7 had not been checked when this file was written.
 ## Gemini app
 
 Saved Style test: make the image first, then `@navyivorysilktest Redo this image in this style.` Starting a fresh chat with the style and a new subject hung twice.
+
+## v4 camera flight (2026-12-25)
+
+**Scene stills (Nano Banana 3, 9:16, 2K, High; references: one sheet per ring with all its real photos).** Four rings standing upright on an ivory silk path between navy folds, staggered left, right, left, right, camera low, each ring described by metal, stone shape, halo and band, stones flat on top facing straight up, never tilted to the camera.
+
+**Flight A (Omni 1.2 Flash, Frames, start frame `quadA`, 9:16, 720p, 8 s):** One unbroken macro camera flight through this exact scene, one physical camera path with no cut, no dissolve, no fade, no ghosting. The four rings are solid metal standing upright and still on the silk: they never move, turn, tilt, bend, change colour or change design, and no ring appears or disappears. Only the camera travels, like a tiny drone. [Then: glide to ring 1; slide right to ring 2 while ring 3 stays visible; slide sideways left, never backing up, to ring 3; slide right and forward to ring 4 and glide around it.] In the final half second a dark navy silk fold very close to the lens sweeps across and covers the entire frame. Smooth constant speed, about two seconds per ring, strong parallax, shallow depth of field. No star flares, no text, no music.
+
+**Flight B:** same prompt with rings 5 to 8, start frame `quadB`, ending with ring 8 large and centred, no silk cover.

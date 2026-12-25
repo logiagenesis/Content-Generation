@@ -104,3 +104,25 @@ Every prompt starts "One continuous shot, no cut, no wipe, no dissolve." and end
 | 7, ring 7 to 8 | light sweeps over the ring, camera drifts right across the silk, eases to a gentle stop on the final ring | Good |
 
 Final: `2026-12-25\De Wet v3 - real pose\De Wet Jewellers - 8 rings - v3 real rings real motion - 720p.mp4`, 31.4 s, 720x1280. Flow audio removed; same Gemini music as v2 (seconds 20 to 51); small real logo at the bottom throughout; real-logo end card. Joined with ffmpeg. Claude has not heard the audio or watched it play.
+
+## 2026-12-25: De Wet v4, camera flight (built from all 77 real photos)
+
+| Item | How | Credits | Verdict (from frame sheets) |
+|---|---|---|---|
+| Orbit test, VB834, 4 photos, 360p | Ingredients | 6 | Ring turns correctly. Dennis refused it: not all the photos |
+| Ring 8 VB834, 16 photos, 720p 6 s | Ingredients | 18 | Good turn, right shape |
+| Ring 1 VB1097, 5 photos, 720p 6 s | Ingredients | 18 | Ring jumps from lying to standing part way |
+| Ring 2 VB1104, 7 photos, 720p 6 s | Ingredients | 18 | Fail: dissolves into a second pose |
+| Take 1, 8 sheets + one-ring silk still, 360p 15 s | Ingredients | 20 | Fail: slideshow. Rings swap in place, rings 5 to 7 wrong |
+| Scene stills `set8`, `quadA`, `quadB` | Nano Banana 3, photo sheets as references | 0 | Good. Rings recognisable, stones flat on top |
+| Take 2, 8 sheets + `set8`, 360p 15 s | Ingredients | 20 | First real camera flight. Rings 4 and 7 missed, two rings wrong, two fades |
+| Flight A take 1, sheets + `quadA`, 720p 8 s | Ingredients | 24 | Fail: rings change pose, ghosting, broken band |
+| Flight A take 2, `quadA` as start frame, 360p 8 s | Frames | 8 | Rings hold. One ghost, wrong stone cut on ring 4 |
+| Flight A take 3, `quadA` as start frame, 720p 8 s | Frames | 24 | Good. USED. Ends with navy silk covering the lens |
+| Flight B take 1, `quadB` as start frame, 720p 8 s | Frames | 24 | Good. USED |
+
+Final: 1080x1920 (enlarged from 720p), 17.4 s. The two flights join behind the navy silk that sweeps over the lens; the silk sliding
+off again was added in ffmpeg. Flow audio removed, Gemini track "Silk and Stone", real logo and end card.
+Known differences from the real rings: ring 5 (VB962) stone looks rounder than the real oval; ring 7 (VA291) shows one
+step-cut centre stone where the real ring has stacked baguettes. Claude has not heard the audio or watched it play.
+Prompts are in the repo's PROMPTS.md.

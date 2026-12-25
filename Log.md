@@ -57,3 +57,10 @@
   another tool (Flow Studio, DeWet-v4 fix) already redoing the rings in the same Flow account.
 - 2026-12-25 08:27 to 08:56: 8 corrected stills (real pose, 0 credits), then v3 video from them (84 credits) after Dennis
   said not to stop. Rings hold their real pose in every clip on the frame sheets. One ghost fade at the start of clip 2.
+- 2026-12-25 09:14: Dennis rejected v3 as "the slideshow methodology". Real cause found: Flow had been given one web photo
+  per ring while 5 to 16 real photos per ring sat unused in the De Wet stock folder.
+- 09:20 to 10:10: all 77 real photos given to Flow (61 for seven rings, 16 for VB834). Flow takes 10 reference images per
+  generation, so the photos of each ring were packed into one sheet. Single-ring turns made first; stopped when Dennis
+  repeated that he wants ONE video of 8 items. Then v4 made as a camera flight past rings that stand together in one scene.
+  Final: `05 Generated Images\2026-12-25\De Wet v4 - one generation all 8 rings\De Wet Jewellers - 8 rings.mp4`.
+  Not yet judged by Dennis.

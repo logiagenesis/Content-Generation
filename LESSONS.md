@@ -57,3 +57,12 @@ A 720p clip's download menu offers "1080p Upscaled". Not tried yet; cost unknown
 - Download one file at a time through the tile menu, or as one zip. Firing many downloads at once made Chrome block Flow downloads until Dennis allowed them again.
 - Mute the Flow tab. It plays sound when a render finishes.
 - Tile right-click menus differ between image, edited-image and video tiles. Look before clicking.
+
+## 2026-12-25: what made real motion work
+
+53. **Give Flow every real photo of the product.** Look in the client's stock folder first. Flow takes 10 reference images per generation; pack several photos of one product into one sheet to fit them all.
+54. **For several products in one video, build one scene still with all of them standing in it first (Nano Banana 3, 0 credits), then fly the camera through it.** A reference still with one product in the middle makes Flow swap products in place, which is a slideshow.
+55. **Use the scene still as the start frame, not as an ingredient next to photo sheets.** With sheets attached, Flow copied the poses from the photos and changed the rings mid-shot. Photos go into making the still; the still goes into the video.
+56. **Four products per 8 seconds holds; eight in one 15 second generation lost and changed some.** Join flights behind something that covers the lens, such as silk.
+57. **Tell the camera not to back up and say which product stays in view next.** That removed the ghosting.
+58. **Flow's length slider goes to 15 seconds.** Read limits off the screen before stating them.
