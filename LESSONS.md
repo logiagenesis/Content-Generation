@@ -12,7 +12,7 @@ The first video came out as a slideshow because the prompts asked for one. Every
 
 ## What works
 
-1. **Product stills (free).** Upload the real product photo, rename it, reference it with `@name` in a prompt of about 45 words, and end with a keep clause ("Keep the stones, setting, band and metal colour of the ring exactly as shown"). Nano Banana 3, 9:16, 2K. 8 out of 8 rings came out recognisable.
+1. **Product stills (free).** Upload the real product photo, rename it, reference it with `@name` in a prompt of about 45 words, and end with a keep clause ("Keep the stones, setting, band and metal colour of the ring exactly as shown"). Nano Banana 3, 9:16, 2K. 8 out of 8 rings came out recognisable. **Corrected 2026-12-25: recognisable was not enough. All 8 were bent. Use every real photo and rules 50 to 55.**
 2. **Real camera travel between two products.** Video > Frames, start frame = still of product A, end frame = still of product B, prompt describes one continuous camera move ("pulls back, sweeps low and fast across the rippling silk with motion blur, lands in a close-up on..."). Worked at 360p/6 s and at 720p/4 s.
 3. **Real product motion.** Start frame only, prompt says the ring turns a quarter rotation while the camera arcs the other way. The ring turned to full side profile and stayed the same ring.
 4. **Long single takes.** Extend adds 3 to 10 s to a clip, and keeps working past 15 s. (But Extend with a reference image gave slide-style changes, which is what made v1 a slideshow.)
@@ -49,7 +49,7 @@ A 720p clip's download menu offers "1080p Upscaled". Not tried yet; cost unknown
 
 - 720p is the highest generation resolution offered on this plan.
 - Shortest clip and shortest Extend: 3 seconds.
-- Flow has no MCP or API connected here. The same models are said to be available through the paid Gemini API (from Dennis's audit document; not checked by Claude).
+- The cloud chat had no Flow MCP or API. **There is one on Dennis's PC: see `FLOW MCP.md`.** The same models are said to be available through the paid Gemini API (from Dennis's audit document; not checked by Claude).
 
 ## Working in the browser
 

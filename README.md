@@ -5,7 +5,9 @@ This is a copy of the working folder `G:\Shared drives\Google Desktop\Content Ge
 
 Last updated: 2026-12-24, 19:50 (Africa/Johannesburg).
 
-## Where things stand right now
+**Start here: `CLAUDE.md`, then `CURRENT STATE.md` and `FLOW MCP.md`.** The section below is the older running record.
+
+## Where things stood on 24 and 25 December
 
 - **2026-12-25 08:56: v3 delivered.** `06 Videos/v3 - real rings real motion - De Wet 8 rings 720p.mp4`. Built from 8 new stills that keep each ring in the pose of its real product photo (`07 Stills`), with camera moves that never circle a ring. **Rejected** by Dennis on 25 Dec 09:14 as a slideshow.
 - **2026-12-25: v1 and v2 are both rejected.** Every ring in them is physically impossible: the band is shown as an open circle while the stone face is turned to the camera, which would be a bent ring. The stills were wrong, so every video frame is wrong. See rules 50 to 52. The line below that says images are "working" is therefore false for ring geometry.
@@ -22,7 +24,7 @@ Last updated: 2026-12-24, 19:50 (Africa/Johannesburg).
 |---|---|
 | `LESSONS.md` | The short version: what works, what fails, what it costs |
 | `PROMPTS.md` | Every prompt used, word for word, with the result |
-| `04 Working Rules/Rules for Flow and Nano Banana 3.md` | 49 numbered working rules |
+| `04 Working Rules/Rules for Flow and Nano Banana 3.md` | 58 numbered working rules. 50 to 58 win where rules clash |
 | `DOCUMENTATION LINKS.md` | Every Google and third-party page that was used |
 | `SESSION ACCOUNT.md` | What Dennis asked for, in his words, and what happened |
 | `05 Generated Images/Generation Log.md` | One line per generated file: settings, prompt, credits, verdict |
