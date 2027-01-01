@@ -40,3 +40,22 @@ Source folder: `..\..\Source Information Transcripts`. All read in full on 2026-
   menus or cost does not apply to Flow or the Gemini app.
 - 5 are selling something directly (1, 7, 11, 12, 15).
 - Nobody in the set shows a full prompt on screen for a good result. The prompts are either hidden, gated or written by another AI.
+
+## Second batch, supplied 2027-01-01
+
+Ten files, all read in full. Several files hold more than one video. "Same as" is judged from the descriptions above, not by comparing files.
+
+| File | What it is | New to us? | Seller / bias |
+|---|---|---|---|
+| New Text Document.txt | Jewellery shop site from Nano Banana 3 ring stills and Omni 1.2 Flash clips; then Gemini select/erase/styles and Image Extract | First part new. Second part same as (10) above | First part promotes a studio |
+| (1) | 12 uses for Antigravity | New, not relevant to rings | Sells a paid community |
+| (2) | Nano Banana 3 in the Gemini app | Same as (8) above | Independent |
+| (3) | Brand system for a drink, through Claude | New, little for rings | Sells a community |
+| (4) | Five upgrades, Gemini app vs Flow | Same as (13) above | Independent |
+| (5) | 15 prompts for the ORIGINAL Nano Banana (old advice); then a 10-edit test against two other models | Second half new and the most useful of the batch | Sells courses; sponsored by Veed and TopView |
+| (6) | Two shop sites through Higgsfield | New, not Google's interface | Promotes Higgsfield |
+| (7) | Layered websites through the API | New, not relevant to rings | Sells a community |
+| (8) | Repeats (3), then API setup, Poly AI setup, three layered sites, a model comparison | Only "edit around your real photo, do not generate it from scratch" is useful | Mixed, several sell something |
+| (9) | One phone photo of a mug turned into a product set; virtual try-on in Figma Weave; repeats (4); then Higgsfield | The mug test is new and useful. The rest is the same as (14), (13) and (15) above | Mug test independent; Figma staff; Higgsfield sponsor |
+
+What came out of it: rules 59 to 70 in `04 Working Rules`.

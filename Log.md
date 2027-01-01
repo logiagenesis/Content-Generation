@@ -64,3 +64,5 @@
   repeated that he wants ONE video of 8 items. Then v4 made as a camera flight past rings that stand together in one scene.
   Final: `05 Generated Images\2026-12-25\De Wet v4 - one generation all 8 rings\De Wet Jewellers - 8 rings.mp4`.
   Not yet judged by Dennis.
+- 2027-01-01: Dennis supplied 10 more transcripts. Read in full, indexed, key claims checked against Google's pages.
+  Rules 59 to 70 added (fixing one part of a ring picture). Nothing generated, 0 credits.
