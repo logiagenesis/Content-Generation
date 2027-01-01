@@ -15,6 +15,9 @@
 - Google Cloud, prompting guide for Nano Banana: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
 - Google Cloud, prompting guide for Veo 3.1: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1
 - Vertex AI video best practice: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/best-practice
+- Nano Banana 3 model card (weak spots), read 2027-01-01: https://deepmind.google/models/model-cards/nano-banana-3/
+- Google blog, Nano Banana 3 in Flow, read 2027-01-01: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/
+- Google Cloud, developer's guide to Nano Banana 3, read 2027-01-01: https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3
 
 ## Third-party (from the research report; treat as claims, not facts)
 

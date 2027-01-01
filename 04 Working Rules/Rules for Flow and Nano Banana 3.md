@@ -90,3 +90,24 @@ Source: `02 Reports\What Google Teaches - read first-hand 2026-12-24.md`. Read i
 56. **Four products per 8 seconds holds; eight in one 15 second generation lost and changed some.** Join flights behind something that covers the lens, such as silk.
 57. **Tell the camera not to back up and say which product stays in view next.** That removed the ghosting.
 58. **Flow's length slider goes to 15 seconds.** Read limits off the screen before stating them.
+
+## Fixing one part of a ring picture (added 2027-01-01)
+
+From 10 more YouTube transcripts, checked against Google's own pages. Nothing here has been tested on a De Wet ring yet.
+**[Google]** = on a Google page. **[Creator]** = one YouTuber's test or claim. **[Ours]** = our own earlier finding or advice.
+
+59. **Fix the fault, do not remake the picture.** In Flow, open the image and click the ring, or drag a box around only the faulty part (for example the claws). **[Google]**
+60. **Add the real photo to the edit and say what it is for.** Then one change and one keep line. **[Ours]** Example, not yet tested:
+    "Change only the claws on this ring to match @vb950: one single claw at each corner. Keep the centre stone, halo, band, metal colour, viewing angle, shadow and background exactly the same."
+61. **Always write the keep line, even after selecting the object.** In one 10-edit test, selecting drifted no less than typing. Selecting only helps you point. **[Creator]**
+62. **Have several fixes? Queue them.** Flow applies up to 5 object edits in one pass, which Google says limits quality loss. Extract and Remove background cannot be queued. **[Google]**
+63. **Keep the good version.** Flow's History keeps every version. **[Google]** In the Gemini app the edit takes the old picture's place in the chat, so download first. **[Creator]**
+64. **Check these after every edit, against the real photo at full zoom:** claw count, halo stone count, stone shape, band, metal colour, left and right. Google lists as weak spots: small text, left/right mix-ups, marked-area edits only partly followed, and products or people not always matching the input. **[Google]** for the weak spots, **[Ours]** for the checklist.
+65. **Anything the photo does not show is invented.** Moving a ring, turning it, or removing what covers it makes the model guess. A mug stood upright got an inside nobody had photographed. **[Creator]** Keep the photo's pose (rule 51).
+66. **Cutouts for social images:** Extract gives the ring as a transparent PNG; Image Extract splits a picture into up to 6 layers (30 uses a day on Pro). **[Google]** Test the cutout on a dark colour, because a thin light edge can show. **[Creator]**
+67. **Exact colours work for backgrounds, not for metal.** Flow takes a hex code. **[Google]** Never recolour a ring into a metal De Wet does not sell. **[Ours]**
+68. **Logo, price and web address still go on outside Flow.** Small text gets redrawn even when told not to **[Creator]**, and Google lists it as a weak spot **[Google]**. Rule 49 stands.
+69. **Settings:** 2K, High thinking. 4K and 8K are Ultra only and are upscales, so they do not add true ring detail. **[Google]** for the limits.
+70. **Video comes last.** Editing a still does not change a video already filmed from it. Fix the still, get it approved, then refilm that take. **[Ours]**
+
+Reference photos: Google says the model takes up to 14. We saw 10 in Flow on 2026-12-25. Go by the number on screen.
